@@ -1,4 +1,18 @@
-# my_cupcable
+# 💡 *MY CUPCABLE*
+
+
+> ### 🚀 CUPCABLE
+> ###### <a href="https://github.com/alauracarlotta/my_cupcable" target="_blank" title="github.com/alauracarlotta/my_cupcable">🚧 UNDER CONSTRUCTION 🚧 </a> 
+> *This application is currently under heavy development.*  
+> *Features are being added and refined daily.*  
+> *Stay tuned for the official release!* 
+
+</br>
+
+## ✨ About ✨
+- 🛠️ A family finance and calendar app featuring expense tracking, reminders, bill splitting, and custom permission profiles for the entire household (including children and support networks)
+
+</br>
 
 A new Flutter project.
 
